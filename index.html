@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courtload</title>
+<meta name="claude:search" content="One-page website for Courtload and its 90-Day Club Accelerator, a profit program for racquet clubs that puts proven programs in place with the club's own staff. Visitors read how it works, sign up for a newsletter on running a profitable club, and book an intro call. Court-blue page with optic-yellow accents and a court booking sheet illustration where empty hours fill with programs. Also: landing page, B2B consulting site, club growth program.">
+<meta name="description" content="Courtload is a 90-day profit program for pickleball, tennis and padel clubs. We find where your club is leaving money on the court, then put proven programs in place with your own team.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--court:light-dark(#1d4f91,#12325c);--deep:light-dark(#123766,#0b1f3a);--ball:#d8f23c;--line:#ffffff;--bg:light-dark(#ffffff,#0a1830);--ink:light-dark(#0d1b2e,#eef3fa);--soft:light-dark(#e9f0f8,#13284a);--mute:light-dark(#4a5a70,#a9b8cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-size:20px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ball);color:#0d1b2e;font-weight:700;text-decoration:none;font-stretch:105%}
+.btn:hover{filter:brightness(1.05)}.btn:focus-visible,a:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--court);color:#fff;padding:12px max(5vw,16px);border-bottom:1px solid rgba(255,255,255,.18)}
+nav .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-stretch:125%;font-size:22px;text-decoration:none;margin-right:auto}
+.logo svg{flex:none}
+nav .links{display:flex;gap:22px;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{opacity:1}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}}
+</style>
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Courtload home">
+   <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="4.5" width="27" height="21" rx="2" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M15 4.5v21M1.5 15h27" stroke="#fff" stroke-width="2.2"/><circle cx="21.5" cy="10" r="4" fill="#d8f23c"/></svg>
+   Courtload
+  </a>
+  <div class="links"><a href="#how">How it works</a><a href="#included">What you get</a><a href="#newsletter">Newsletter</a><a href="#about">About</a></div>
+  <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Vx63O_F_Q9NTHgsE7E7wOodH3Kk9j4u2-Acpo7-RDS_SAc_6BwjnOxXtr4TBITcCqeHiOQEoB" target="_blank" rel="noopener">Book a call</a>
+ </div>
+</nav>
+
+<style>
+.hero{background:var(--court);color:#fff;padding-top:clamp(40px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,64px)}
+.hero .lede{font-size:clamp(18px,1.6vw,20px);color:#dfe8f5}
+.hero .cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.hero .cta span{font-size:15px;color:#c3d3ea}
+.sports{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.sports span{border:1.5px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 12px;font-size:14px}
+.sheet{background:var(--deep);border:2px solid rgba(255,255,255,.9);border-radius:6px;padding:18px 18px 14px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.sheet .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:#c3d3ea;margin-bottom:12px;flex-wrap:wrap}
+.sheet .top b{color:#fff;font-size:16px;font-stretch:112%}
+.grid{display:grid;grid-template-columns:62px repeat(16,minmax(0,1fr));gap:3px;font-size:12px}
+.grid .h{color:#9fb4d1;text-align:center;font-size:11px;padding-bottom:4px}
+.grid .c{color:#dfe8f5;display:flex;align-items:center;font-size:13px;white-space:nowrap}
+.slot{height:30px;border-radius:3px;background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.16)}
+.slot.b{background:#fff;border:0;opacity:.9}
+.slot.bc{background:var(--ball);border:0;position:relative;overflow:hidden}
+.sheet .key{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:14px;color:#dfe8f5}
+.sheet .key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.tag{position:absolute;left:4px;top:50%;transform:translateY(-50%);color:#0d1b2e;font-weight:800;font-size:11px;white-space:nowrap;font-stretch:90%}
+.note{font-size:13px;color:#9fb4d1;margin:10px 0 0}
+.hero .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:2px;margin-top:clamp(40px,6vw,80px);border-top:2px solid rgba(255,255,255,.9)}
+.stats div{padding:22px 18px 0 0}
+.stats b{display:block;font-size:clamp(30px,4vw,48px);font-stretch:118%;font-weight:900;color:var(--ball);line-height:1}
+.stats span{font-size:15px;color:#dfe8f5}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.hero .stats{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:44px repeat(16,minmax(0,1fr));gap:2px}.grid .h{font-size:9px}.grid .c{font-size:11px}.slot{height:24px}.tag{display:none}.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+ <div class="wrap">
+  <div>
+   <div class="sports"><span>Pickleball</span><span>Tennis</span><span>Padel</span></div>
+   <h1>More revenue from the courts you already have.</h1>
+   <p class="lede">Courtload is a 90-day profit program for racquet clubs. We go through your numbers, find where the club is leaving money on the court, and put proven programs in place with your own team.</p>
+   <div class="cta"><a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Vx63O_F_Q9NTHgsE7E7wOodH3Kk9j4u2-Acpo7-RDS_SAc_6BwjnOxXtr4TBITcCqeHiOQEoB" target="_blank" rel="noopener">Apply for the 90-Day Club Accelerator</a><span>Starts with a 15-minute call. No software to switch.</span></div>
+  </div>
+  <figure class="sheet" style="margin:0" aria-label="Court booking sheet: rentals fill the evenings, and programs fill the empty hours around them">
+   <div class="top"><b>Tuesday court sheet</b><span>6 courts · 6am to 10pm</span></div>
+   <div class="grid" id="grid"></div>
+   <div class="key"><span><i style="background:#fff"></i>Court rentals</span><span><i style="background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.4)"></i>Empty, earning nothing</span><span><i style="background:var(--ball)"></i>Programs we help you run</span></div>
+   <p class="note">Illustration of a typical club week, not a real club's schedule.</p>
+  </figure>
+ </div>
+ <div class="wrap stats">
+  <div><b>90 days</b><span>From a numbers review to programs running, with weekly coaching</span></div>
+  <div><b>1 operator</b><span>Who built and ran his own club, on every call</span></div>
+  <div><b>0</b><span>New software, and none of your court hours. The revenue stays yours</span></div>
+ </div>
+</header>
+
+<style>
+.problem{background:var(--bg)}
+.problem .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.problem .big{font-size:clamp(26px,3vw,36px);font-weight:800;font-stretch:112%;line-height:1.15;max-width:none}
+.problem .big mark{background:none;color:var(--court);box-shadow:inset 0 -.35em 0 var(--ball)}
+:root[data-theme=dark] .problem .big mark{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .problem .big mark{color:#fff}}
+@media(max-width:800px){.problem .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band problem">
+ <div class="wrap">
+  <p class="big">Court rentals keep the lights on. Programs and members are <mark>where the profit is</mark>.</p>
+  <div>
+   <p>Most clubs are packed from 5 to 9 and quiet the rest of the day. They earn most of their money one court booking at a time, and they lose players who never find a group, a league or a reason to come back.</p>
+   <p>The clubs that make real money run a full calendar of programs that bring in new players, give them a reason to play every week and turn them into members. Each piece feeds the next, and the order matters.</p>
+   <p>Building that takes time, and most owners are busy running the front desk. Courtload hands you a playbook that's already been built and tested, and helps your team run it. We don't rent your courts or run your sessions. The programs, the players and the revenue stay yours.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.how{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;border-top:3px solid var(--court)}
+.steps li{list-style:none;padding:22px 22px 8px 0;position:relative}
+.steps li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--ball);border:3px solid var(--court)}
+.steps .wk{font-size:14px;color:var(--mute);font-weight:600;display:block;margin:8px 0 6px}
+.steps p{font-size:16px;color:var(--mute)}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr);border-top:0;border-left:3px solid var(--court)}.steps li{padding:0 0 18px 26px}.steps li::before{top:4px;left:-10px}}
+</style>
+<section class="band how" id="how">
+ <div class="wrap">
+  <h2>How the 90-Day Club Accelerator works</h2>
+  <p>Ninety days of working with you and your staff. By the end, your team can run the programs without us.</p>
+  <ol class="steps" style="padding:0;margin-bottom:0">
+   <li><span class="wk">Weeks 1 to 2</span><h3>Run the numbers</h3><p>We go through your bookings, pricing, members and programs to see how full each court hour is, what it earns and where players drop off.</p></li>
+   <li><span class="wk">Week 2</span><h3>Pick the right programs</h3><p>We choose the two or three programs that will add the most revenue at your club first, based on your hours, coaches and players.</p></li>
+   <li><span class="wk">Weeks 3 to 6</span><h3>Launch them with your team</h3><p>Formats, schedules, pricing, signup pages and scripts, set up in your club's name. Your staff runs them, and we're with you every week.</p></li>
+   <li><span class="wk">Weeks 7 to 13</span><h3>Track and tune</h3><p>We follow signups, revenue and retention every week, fix what's slow, and plan the next programs to add.</p></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.inc .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:start}
+.inc ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.inc li{padding:18px 0;border-bottom:1px solid light-dark(#d5dfec,#24406a)}
+.inc li b{display:block;font-stretch:108%;font-size:18px;margin-bottom:4px}
+.inc li span{font-size:16px;color:var(--mute)}
+.inc .side p{color:var(--mute)}
+@media(max-width:860px){.inc .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.inc ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band inc" id="included">
+ <div class="wrap">
+  <div class="side">
+   <h2>What you get</h2>
+   <p>A plan built for your club, not a course. Every program we put in place was run at a real club first, and everything carries your club's name, so players never hear of Courtload.</p>
+  </div>
+  <ul id="incl"></ul>
+ </div>
+</section>
+
+<style>
+.about{background:var(--deep);color:#fff}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about p{color:#dfe8f5}
+.about h2{color:#fff}
+.quote{border-left:4px solid var(--ball);padding-left:22px}
+.quote b{display:block;font-size:clamp(64px,9vw,120px);font-stretch:125%;font-weight:900;color:var(--ball);line-height:.95}
+.quote span{font-size:18px;color:#dfe8f5;display:block;max-width:34ch}
+.quote small{display:block;margin-top:12px;font-size:14px;color:#9fb4d1}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+ <div class="wrap">
+  <div>
+   <h2>Built inside a real club</h2>
+   <p>I'm Tom Legzdins, the founder of Courtload. I signed the leases, built my own pickleball club and ran it, through every decision about pricing, courts and staff.</p>
+   <p>I ran just about every program a club can run, and learned which ones made money, which ones didn't, and how they feed each other. Bootcamps in our quietest hours brought in new players every month, and most of them stayed. The catch was that I built every piece of it myself.</p>
+   <p>Courtload is that playbook, set up so your team can run it without you in the middle of it. I've made the mistakes already, so you don't have to.</p>
+  </div>
+  <div class="quote">
+   <b>~80%</b>
+   <span>of bootcamp graduates at my club stayed on, through memberships, open play, private lessons or the next-level bootcamp.</span>
+   <small>One club's results. Every club is different, and yours will depend on your coaches, pricing and follow-up.</small>
+  </div>
+ </div>
+</section>
+
+<style>
+.fit .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px)}
+.fit ul{padding:0;margin:0;list-style:none}
+.fit li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid light-dark(#d5dfec,#24406a)}
+.fit li::before{content:"";position:absolute;left:0;top:17px;width:16px;height:16px;border-radius:50%;background:var(--ball);box-shadow:inset 0 0 0 2px var(--court)}
+.fit .no li::before{background:none;box-shadow:inset 0 0 0 2px var(--mute)}
+@media(max-width:760px){.fit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fit">
+ <div class="wrap">
+  <div>
+   <h2>A good fit if</h2>
+   <ul>
+    <li>You run an independent pickleball, tennis or padel club</li>
+    <li>Most of your revenue comes from court rentals, and you know there's more in the club</li>
+    <li>You have coaches or staff who can run programs with the right playbook</li>
+    <li>You want recurring revenue from members, not one busy season</li>
+   </ul>
+  </div>
+  <div class="no">
+   <h2>Probably not if</h2>
+   <ul>
+    <li>You want someone to run the club for you day to day</li>
+    <li>You're looking for new booking software. We work with the one you have</li>
+    <li>You're looking for a quick discount promotion rather than lasting programs</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+.news{background:var(--soft)}
+.news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.news h2 span{display:block;font-size:16px;font-weight:600;font-stretch:100%;color:var(--mute);margin-bottom:10px;letter-spacing:0}
+.news p{color:var(--mute)}
+.news ul{margin:0 0 22px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.news li{border:1.5px solid var(--court);border-radius:999px;padding:4px 12px;font-size:14px}
+.news .bh{min-height:64px}
+.news .alt2{margin:10px 0 0;font-size:14px}
+@media(max-width:800px){.news .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band news" id="newsletter">
+ <div class="wrap">
+  <div>
+   <h2><span>The Courtload newsletter</span>How profitable clubs actually work.</h2>
+   <p>Every couple of weeks, one short piece on a part of running a racquet club that makes or loses money. Real numbers and lessons from running a club, no fluff. Free, and you can unsubscribe anytime.</p>
+  </div>
+  <div>
+   <ul><li>Pricing</li><li>Court use</li><li>Programs</li><li>Members</li><li>Staff</li><li>The numbers</li></ul>
+   <div class="bh"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="85aab42f-555c-4465-8338-0f437d7d8101"></script></div>
+   <p class="alt2">Form not showing? Subscribe at <a href="https://courtload.beehiiv.com" target="_blank" rel="noopener">courtload.beehiiv.com</a></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.final{background:var(--ball);color:#0d1b2e;text-align:center}
+.final h2{font-size:clamp(32px,4.6vw,54px);max-width:18ch;margin-inline:auto}
+.final p{margin-inline:auto;font-size:18px}
+.final .btn{background:var(--court);color:#fff;font-size:18px;min-height:56px;padding:0 32px}
+.final .alt{font-size:16px;margin-top:22px}
+.final .alt a{font-weight:700}
+</style>
+<section class="band final" id="contact">
+ <div class="wrap">
+  <h2>Let's look at your numbers.</h2>
+  <p>Applying starts with a 15-minute call. We'll look at where your club makes its money, find the biggest gap, and tell you honestly whether the Accelerator is a fit.</p>
+  <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Vx63O_F_Q9NTHgsE7E7wOodH3Kk9j4u2-Acpo7-RDS_SAc_6BwjnOxXtr4TBITcCqeHiOQEoB" target="_blank" rel="noopener">Apply for the 90-Day Club Accelerator</a>
+  <p class="alt">Or email <a href="mailto:tom@courtload.com">tom@courtload.com</a></p>
+ </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#9fb4d1;font-size:14px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff;font-stretch:125%}
+</style>
+<footer>
+ <div class="wrap">
+  <span><b>Courtload</b> · Profit programs for racquet clubs</span>
+  <span>© 2026 1001815829 Ontario Inc. o/a Courtload · Toronto, Canada</span>
+ </div>
+</footer>
+
+<script>
+{
+ const hrs=['6a','7','8','9','10','11','12p','1','2','3','4','5','6','7','8','9'];
+ // b = rental, . = empty, letters = programs
+ const names={x:'Bootcamp',l:'League',d:'Ladder',m:'Member play'};
+ const courts=[
+  'bb.xxx..b..bbbbb',
+  'b..xxx....bbbbbb',
+  '.mmm..dd...bbbbb',
+  'b.mmm.dd..bbbbb.',
+  '.........bbbllll',
+  '..........bblll.'];
+ const g=document.getElementById('grid');
+ let h='<div></div>'+hrs.map(x=>`<div class="h">${x}</div>`).join('');
+ courts.forEach((r,i)=>{
+  h+=`<div class="c">Court ${i+1}</div>`;
+  for(let j=0;j<r.length;j++){
+   const s=r[j];
+   if(names[s]){let n=1;while(r[j+n]===s)n++;h+=`<div class="slot bc" style="grid-column:span ${n}"><span class="tag">${names[s]}</span></div>`;j+=n-1;continue}
+   h+=`<div class="slot${s==='b'?' b':''}"></div>`;
+  }
+ });
+ g.innerHTML=h;
+
+ const inc=[
+  ['A full numbers review','How full each court hour is, what it earns, and where players drop off. Most owners have never seen their club laid out this way.'],
+  ['A 90-day plan for your club','The programs that will add the most revenue at your club, in the order to launch them.'],
+  ['Everything ready to run','Formats, schedules, pricing, signup pages and the scripts your staff use, set up in your club\u2019s name.'],
+  ['Staff training','Your coaches and front desk learn to run the programs and sell the next step to every player.'],
+  ['Weekly coaching','A standing call with Tom for all 90 days to review the numbers, fix what\u2019s slow and plan what\u2019s next.'],
+  ['A system that stays','By day 90 your team runs it without us, and you know which numbers to watch.']];
+ document.getElementById('incl').innerHTML=inc.map(([t,d])=>`<li><b>${t}</b><span>${d}</span></li>`).join('');
+
+}
+</script>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>
